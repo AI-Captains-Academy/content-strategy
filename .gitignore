@@ -2,7 +2,7 @@
 output/*/
 !output/.gitkeep
 
-# Saved voice profiles (email-automation only)
+# Saved voice profiles (created by /voice command)
 config/voices/*/
 !config/voices/.gitkeep
 
