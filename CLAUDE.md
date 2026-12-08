@@ -81,7 +81,7 @@ Task tool with all that content pasted  <- doubled context usage
 ## Workflow: /build-strategy
 
 ### Phase 1: Input & Planning (MANDATORY)
-1. Read `config/member-profile.md` for member branding/niche
+1. Read `config/member-profile.md` for member branding/niche. If it does not exist, tell the user to run `/setup` first and stop.
 2. Collect: client name, business URL, social profile URLs, ideal customer, 90-day goals (optional), brand guidelines (optional)
 3. **Ask: "Light mode or full mode?"**
    - **Light**: Brand voice doc + 30-day calendar + cold email. Faster, fewer tokens. Good for initial prospecting.
@@ -237,7 +237,7 @@ output/<client-slug>/
 | What | Where |
 |------|-------|
 | This file (orchestration hub) | `CLAUDE.md` |
-| Settings | `.claude/settings.local.json` |
+| Settings | `.claude/settings.json` |
 | Commands | `.claude/commands/build-strategy.md`, `setup.md`, `voice.md` |
 | Agents | `.claude/agents/brand-researcher.md`, `competitor-analyst.md`, `voice-architect.md`, `strategy-architect.md`, `calendar-builder.md`, `template-writer.md`, `cover-letter-writer.md`, `quality-reviewer.md` |
 | Skills | `.claude/skills/brand-voice/`, `content-strategy-frameworks/`, `platform-strategy/`, `content-calendar/`, `strategy-outreach/`, `qas-checklist/` |

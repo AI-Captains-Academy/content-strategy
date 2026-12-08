@@ -108,6 +108,6 @@ You can edit it anytime. Next steps:
                      by analyzing their writing samples. This gives
                      /build-strategy a head start on matching their voice.
 
-Note: Tool permissions are pre-configured in .claude/settings.local.json.
+Note: Tool permissions are pre-configured in .claude/settings.json.
 You won't need to approve individual tool calls during strategy builds.
 ```

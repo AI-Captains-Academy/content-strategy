@@ -2,7 +2,22 @@
 
 A multi-agent rig that produces a full content strategy for any business -- brand voice document, 90-day content calendar, platform templates, outreach sequences, and competitor analysis. Members use it to close $1,500-$5,000 strategy engagements via the "I analyzed your content and built a sample plan" cold outreach motion.
 
+## Requirements
+
+- [Claude Code](https://code.claude.com/docs/en/setup) CLI installed and configured
+- [Git](https://git-scm.com/downloads), to copy the rig
+
 ## Quick Start
+
+Copy the rig and open it in Claude Code:
+
+```bash
+git clone https://github.com/AI-Captains-Academy/content-strategy.git
+cd content-strategy
+claude
+```
+
+Then:
 
 - `/setup` -- Configure your branding, niche, and preferences (run once)
 - `/voice` -- (Optional) Pre-build a voice profile for a client from their writing samples
@@ -30,7 +45,7 @@ content-strategy/
   CLAUDE.md                          # Orchestration hub
   README.md                         # This file
   .claude/
-    settings.local.json             # Pre-configured permissions
+    settings.json                   # Pre-configured permissions
     agents/
       brand-researcher.md           # Phase 2: Brand research
       competitor-analyst.md         # Phase 2: Competitor analysis
@@ -56,3 +71,7 @@ content-strategy/
     voices/                         # Saved voice profiles (cross-rig)
   output/                           # Generated strategies
 ```
+
+## Credits
+
+Inspired by the [safe-agentic-workflow](https://github.com/bybren-llc/safe-agentic-workflow) pattern by Bybren LLC.
