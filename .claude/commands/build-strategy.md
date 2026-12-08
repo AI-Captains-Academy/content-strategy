@@ -2,6 +2,10 @@
 
 Build a comprehensive content strategy for a client. Choose light mode (brand voice doc + 30-day calendar + cold email for prospecting) or full mode (brand voice doc + 90-day calendar + 20 platform templates + 3 outreach sequences + competitor analysis + content strategy + cover letter).
 
+## Before Anything Else
+
+If `config/member-profile.md` does not exist, tell the user "Run /setup first. It saves your branding and preferences, which every strategy uses." and stop. Do not ask for any input below.
+
 ## Input: $ARGUMENTS
 
 If no arguments provided, ask the user for:
